@@ -1,0 +1,12 @@
+string:
+
+-- string is a cobination of character or we can the collection of character.
+-- string which is ponoted with single quotes and do quotes.
+
+-- string in python are surrounded by either single quotation marks, or doble quotes marks.
+
+
+exampale string:-
+-->"hello"
+-->'hello'
+-->"""hello"""
